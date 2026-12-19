@@ -1,0 +1,11 @@
+numpy
+pandas
+scikit-learn
+matplotlib
+opencv-python<5
+Pillow
+tqdm
+torch
+torchvision
+ultralytics
+segment-anything
